@@ -1,0 +1,19 @@
+(kicad_pcb (version 20221018) (generator pcb2print3d)
+  (general
+    (thickness 1.6)
+  )
+
+  (gr_line (start 0 0) (end 50 0) (layer "Edge.Cuts") (width 0.1))
+  (gr_line (start 50 0) (end 50 30) (layer "Edge.Cuts") (width 0.1))
+  (gr_line (start 50 30) (end 0 30) (layer "Edge.Cuts") (width 0.1))
+  (gr_line (start 0 30) (end 0 0) (layer "Edge.Cuts") (width 0.1))
+
+  (footprint "MountingHole:MountingHole_3.2mm_M3"
+    (at 5 5)
+    (pad 1 thru_hole circle (at 5 5) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask"))
+  )
+  (footprint "MountingHole:MountingHole_3.2mm_M3"
+    (at 45 25)
+    (pad 1 thru_hole circle (at 45 25) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask"))
+  )
+)

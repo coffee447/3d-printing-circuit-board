@@ -1,0 +1,48 @@
+<svg width="960" height="320" viewBox="0 0 960 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="boardGrad" x1="40" y1="40" x2="300" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B7A53"/>
+      <stop offset="1" stop-color="#0E5A68"/>
+    </linearGradient>
+    <linearGradient id="layerGrad" x1="120" y1="120" x2="280" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2AD4D9"/>
+      <stop offset="1" stop-color="#1BB7C9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon background -->
+  <rect x="20" y="20" width="300" height="280" rx="36" fill="#0F172A"/>
+
+  <!-- PCB base -->
+  <rect x="48" y="48" width="170" height="170" rx="20" fill="url(#boardGrad)" stroke="#34D399" stroke-width="3"/>
+
+  <!-- Traces -->
+  <path d="M78 90H126V126H170" stroke="#A7F3D0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 168H112V138H152V182H186" stroke="#A7F3D0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="78" cy="90" r="7" fill="#CCFBF1"/>
+  <circle cx="170" cy="126" r="7" fill="#CCFBF1"/>
+  <circle cx="78" cy="168" r="7" fill="#CCFBF1"/>
+  <circle cx="186" cy="182" r="7" fill="#CCFBF1"/>
+
+  <!-- 3D printed stack -->
+  <g transform="translate(138,136)">
+    <path d="M0 68L64 36L128 68L64 100L0 68Z" fill="#155E75"/>
+    <path d="M0 48L64 16L128 48L64 80L0 48Z" fill="#0EA5E9"/>
+    <path d="M0 28L64 -4L128 28L64 60L0 28Z" fill="url(#layerGrad)"/>
+  </g>
+
+  <!-- Stylized nozzle -->
+  <g transform="translate(202,52)">
+    <rect x="0" y="0" width="30" height="28" rx="6" fill="#94A3B8"/>
+    <path d="M15 28L23 44H7L15 28Z" fill="#CBD5E1"/>
+    <circle cx="15" cy="45.5" r="2.5" fill="#22D3EE"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(360,88)">
+    <text x="0" y="78" fill="#0F172A" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="0.3">pcb2print3d</text>
+    <text x="2" y="124" fill="#334155" font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" font-size="24" font-weight="500" letter-spacing="0.4">
+      PCB to 3D printable model converter
+    </text>
+  </g>
+</svg>
